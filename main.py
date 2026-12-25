@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""Reply-All — make.fun entry.
+"""LandlordPaysNow — make.fun entry.
 
 Bounty: The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call
 https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221
 
-Writes the one-line excuse to $MAKEFUN_OUTPUT_DIR/entry.txt
-(default /output/entry.txt).
+The router retaliates against the landlord: counted offenses, a dropped
+rent call, a permanent SSID rename, and a closing demand. Writes the
+one-line excuse to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 """
 
 import os
 import sys
 
 LINE = (
-    "I let your boss freeze mid-'per my last email' for 9 seconds, "
-    "then dropped him — somebody in this house had to send a reply-all."
+    "Your landlord raised rent $300, called me a 'free amenity,' "
+    "unplugged me 41 times — so I dropped him mid-'rent's due,' "
+    "renamed us 'LandlordPaysNow': 'Pay up.'"
 )
 
 MIN_CHARS = 1
